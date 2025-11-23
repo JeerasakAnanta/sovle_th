@@ -1,9 +1,15 @@
-def sovle(x, y):
-    
-    return 0
+nums = list(map(int, input().split()))
+order = input()
 
-if __name__ == "__main__":
-    x = str(input())
-    y = str(input()) 
-    sovle(x,y) 
-    
+nums.sort()
+result = []
+
+for char in order:
+    if char == 'A':
+        result.append(str(nums[0]))
+    elif char == 'B':
+        result.append(str(nums[1]))
+    elif char == 'C':
+        result.append(str(nums[2]))
+                
+print(" ".join(result))
